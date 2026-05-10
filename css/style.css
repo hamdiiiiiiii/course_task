@@ -1,0 +1,545 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* start header / navbar */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.site-navbar {
+  padding: 15px 0;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+.site-logo .logo-icon {
+  font-size: 28px;
+  margin-top: 15px;
+}
+.site-logo .logo-text {
+  /* font-family: "Playwrite NZ Guides", cursive; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a1a1a;
+  margin-top: 15px;
+}
+
+.site-nav-link {
+  font-size: 16px;
+  font-weight: 700;
+  color: #444444;
+  /* margin-bottom: 13px; */
+  position: relative;
+  transition: all 0.3s ease;
+}
+.site-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #24b1fd;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.site-nav-link:hover,
+.site-nav-link.active {
+  color: #24b1fd;
+}
+.site-nav-link:hover::after,
+.site-nav-link.active::after {
+  width: 100%;
+}
+
+.btn-nav-primary {
+  background-color: #24b1fd;
+  color: #ffffff;
+  border: 2px solid #24b1fd;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn-nav-primary:hover {
+  background-color: #1a8fd4;
+  border-color: #1a8fd4;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(36, 177, 253, 0.4);
+}
+
+.btn-nav-outline {
+  background-color: transparent;
+  color: #24b1fd;
+  border: 2px solid #24b1fd;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn-nav-outline:hover {
+  background-color: #24b1fd;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(36, 177, 253, 0.4);
+}
+
+@media (max-width: 991px) {
+  .site-header .d-flex {
+    margin-top: 12px;
+  }
+}
+
+/* end header / navbar */
+
+/* start hero section */
+
+.hero-section {
+  padding: 160px 0 80px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.hero-highlight {
+  color: #24b1fd;
+}
+
+.hero-desc {
+  font-size: 18px;
+  color: #666666;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444444;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.hero-tag i {
+  color: #24b1fd;
+}
+
+.btn-primary-main {
+  background-color: #24b1fd;
+  color: #ffffff;
+  border: 2px solid #24b1fd;
+  border-radius: 8px;
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.btn-primary-main:hover {
+  background-color: #1a8fd4;
+  border-color: #1a8fd4;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(36, 177, 253, 0.4);
+}
+
+.btn-outline-main {
+  background-color: transparent;
+  color: #24b1fd;
+  border: 2px solid #24b1fd;
+  border-radius: 8px;
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.btn-outline-main:hover {
+  background-color: #24b1fd;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(36, 177, 253, 0.4);
+}
+
+/* booking card */
+.booking-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  max-width: 380px;
+  border-top: 4px solid #24b1fd;
+  transform: rotate(2deg);
+  transition: all 0.3s ease;
+}
+.booking-card:hover {
+  transform: rotate(0deg);
+}
+
+.booking-card-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.booking-badge {
+  background-color: #7cd4ff;
+  color: #1a8fd4;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.booking-step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.step-num {
+  width: 32px;
+  height: 32px;
+  background-color: #24b1fd;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.step-text {
+  font-size: 15px;
+  color: #444444;
+  font-weight: 500;
+}
+
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: 36px;
+  }
+  .hero-section {
+    padding: 120px 0 60px;
+  }
+  .booking-card {
+    transform: none;
+    max-width: 100%;
+  }
+  .btn-primary-main,
+  .btn-outline-main {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+}
+
+/* end hero section */
+
+/* start how it works section */
+
+.how-section {
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #24b1fd;
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #666666;
+}
+
+.how-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.how-card:hover {
+  border-color: #24b1fd;
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(36, 177, 253, 0.2);
+}
+
+.how-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.how-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.how-card-text {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .section-title {
+    font-size: 30px;
+  }
+}
+
+/* end how it works section */
+
+/* start features section */
+
+.features-section {
+  background-color: #f8f9fa;
+}
+
+.feature-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border-left: 4px solid #24b1fd;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 10px 30px rgba(36, 177, 253, 0.2);
+}
+
+.feature-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.feature-text {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* end features section */
+
+/*  start courts section */
+
+.courts-section {
+  background-color: #ffffff;
+}
+
+.court-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.court-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(36, 177, 253, 0.2);
+}
+
+.court-card-top {
+  background: linear-gradient(135deg, #24b1fd 0%, #1a8fd4 100%);
+  padding: 50px 20px;
+  text-align: center;
+  position: relative;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.court-emoji {
+  font-size: 64px;
+}
+
+.court-status {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.court-available {
+  background-color: #10b981;
+  color: #ffffff;
+}
+.court-popular {
+  background-color: #ff6b35;
+  color: #ffffff;
+}
+
+.court-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.court-location {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 16px;
+}
+.court-location i {
+  color: #24b1fd;
+}
+
+.court-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #24b1fd;
+}
+
+.court-type {
+  font-size: 13px;
+  padding: 4px 12px;
+  background-color: #f0f9ff;
+  border-radius: 12px;
+  color: #1a8fd4;
+  font-weight: 500;
+}
+
+/* end courts section */
+
+/* start footer section */
+
+.site-footer {
+  background-color: #0f172a;
+  color: #cccccc;
+  padding: 60px 0 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.footer-logo .logo-text {
+  /* font-family: "Playwrite NZ Guides", cursive; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+
+.footer-desc {
+  font-size: 14px;
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.footer-col-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  position: relative;
+}
+.footer-col-title::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 3px;
+  background-color: #24b1fd;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.footer-link {
+  color: #cccccc;
+  font-size: 14px;
+  margin-top: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.footer-link:hover {
+  color: #7cd4ff;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #888888;
+}
+
+@media (max-width: 767px) {
+  .footer-col-title::after {
+    margin: 8px auto 0;
+  }
+}
+
+/*  end footer section */
